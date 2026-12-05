@@ -20,6 +20,8 @@ import com.example.demo.dto.StudentSummaryDTO;
 
 import jakarta.validation.Valid;
 
+
+
 @RestController
 public class StudentController {
 
@@ -219,10 +221,9 @@ public class StudentController {
         return studentService.updateStudentCity(id, city);
     }
 
+    @PreAuthorize("hasAuthority('STUDENT_DELETE')")
     @DeleteMapping("/students/{id:\\d+}")
-    public String deleteStudent(
-            @PathVariable("id") Long id) {
-
+    public String deleteStudent(@PathVariable("id") Long id) {
         return studentService.deleteStudent(id);
     }
 }
