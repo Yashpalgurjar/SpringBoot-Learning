@@ -221,7 +221,7 @@ public class StudentController {
 
         return studentService.updateStudentCity(id, city);
     }
-    @PreAuthorize("hasAuthority('STUDENT_UPDATE')")
+    @PreAuthorize("hasAuthority('STUDENT_DELETE')")
     @DeleteMapping("/students/{id:\\d+}")
     public String deleteStudent(
             @PathVariable("id") Long id) {
