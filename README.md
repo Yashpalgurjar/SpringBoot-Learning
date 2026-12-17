@@ -182,4 +182,4 @@ This repository is continuously updated as I learn new concepts, implement featu
 
 ---
 
-⭐ If you find this repository useful, feel free to explore it!
+⭐ if you want work or invite me to do some project togethere please message me.
